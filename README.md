@@ -92,8 +92,8 @@ characters  Yuna · Aqua · Celes
 <sub><code>MEMORY_003</code> · <b>GAME NAME</b> — short description (optional)</sub>
 </td>
 <td width="50%" valign="top">
-<img src="assets/placeholder.svg" alt="MEMORY_004 — GAME NAME" width="100%"><br>
-<sub><code>MEMORY_004</code> · <b>GAME NAME</b> — short description (optional)</sub>
+<img src="luigi-mansion/Captura de Tela (340).png" alt="MEMORY_004 — GAME NAME" width="100%"><br>
+<sub><code>MEMORY_004</code> · <b>Luigi's Mansion</b> — Luigi saves his brother Mario </sub>
 </td>
 </tr>
 </table>
