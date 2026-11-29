@@ -4,7 +4,7 @@
 <code>PERSONAL ARCHIVE</code> &nbsp;·&nbsp; <code>DIGITAL PRESERVATION</code> &nbsp;·&nbsp; <code>PLAYER 01</code>
 </p>
 
-## LIVING ARCHIVE
+## ✦ LIVING ARCHIVE
 
 This repository is continuously updated as I capture new gaming memories. The collection grows over time, and its organization and preservation guidelines may evolve alongside it.
 
