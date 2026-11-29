@@ -1,13 +1,13 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="400" height="300" role="img" aria-labelledby="t">
   <title id="t">Kingdom Hearts — hearts, friendship, light</title>
   <defs>
-    <linearGradient id="gBV" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#648BFF"/><stop offset="1" stop-color="#9875FF"/></linearGradient>
+    <linearGradient id="gBV" gradientUnits="userSpaceOnUse" x1="120" y1="40" x2="280" y2="210"><stop offset="0" stop-color="#648BFF"/><stop offset="1" stop-color="#9875FF"/></linearGradient>
     <linearGradient id="gEdge" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#648BFF"/><stop offset=".5" stop-color="#9875FF"/><stop offset="1" stop-color="#C8C4FF"/></linearGradient>
     <radialGradient id="glow"><stop offset="0" stop-color="#9875FF" stop-opacity=".4"/><stop offset="1" stop-color="#9875FF" stop-opacity="0"/></radialGradient>
     <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#303858" stroke-opacity=".3"/></pattern>
-    <clipPath id="L"><rect x="100" y="40" width="100" height="160"/></clipPath>
-    <clipPath id="R"><rect x="200" y="40" width="100" height="160"/></clipPath>
-    <path id="heart" d="M200 180 C150 144 128 120 128 96 C128 74 146 60 166 60 C182 60 194 69 200 82 C206 69 218 60 234 60 C254 60 272 74 272 96 C272 120 250 144 200 180 Z"/>
+    <filter id="soft" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="5"/></filter>
+    <path id="hl" d="M200,206 C150,170 118,140 118,104 C118,76 140,60 164,62 C184,64 196,80 194,96 C192,108 178,116 168,108 C160,100 168,88 178,92"/>
+    <path id="hr" d="M200,206 C250,170 282,140 282,104 C282,76 260,60 236,62 C216,64 204,80 206,96 C208,108 222,116 232,108 C240,100 232,88 222,92"/>
   </defs>
   <style>
     .serif{font-family:Georgia,"Times New Roman",serif}
@@ -16,10 +16,14 @@
     @keyframes spin{to{transform:rotate(360deg)}}
     @keyframes spinr{to{transform:rotate(-360deg)}}
     @keyframes flow{to{stroke-dashoffset:-48}}
+    @keyframes trace{to{stroke-dashoffset:-1000}}
+    @keyframes pulse{0%,100%{opacity:.35}50%{opacity:.9}}
     @keyframes twinkle{0%,100%{opacity:.25;transform:scale(.8)}50%{opacity:1;transform:scale(1)}}
-    @keyframes beat{0%,100%{transform:scale(1)}14%{transform:scale(1.035)}28%{transform:scale(1)}42%{transform:scale(1.025)}56%{transform:scale(1)}}
+    @keyframes beat{0%,100%{transform:scale(1)}14%{transform:scale(1.03)}28%{transform:scale(1)}42%{transform:scale(1.02)}56%{transform:scale(1)}}
     .spin{animation:spin 90s linear infinite}.spinr{animation:spinr 70s linear infinite}
     .flow{animation:flow 5s linear infinite}
+    .trace{animation:trace 7s linear infinite}
+    .pulse{animation:pulse 4s ease-in-out infinite}
     .tw{animation:twinkle 5s ease-in-out infinite}.tw2{animation-delay:-1.7s}.tw3{animation-delay:-3.2s}
     .beat{animation:beat 5s ease-in-out infinite}
     @media (prefers-reduced-motion:reduce){*{animation:none!important}}
@@ -33,13 +37,30 @@
   <circle class="fb spin" cx="200" cy="124" r="98" fill="none" stroke="#648BFF" stroke-opacity=".6" stroke-dasharray="1 9" stroke-width="1.5" stroke-linecap="round"/>
   <circle class="fb spinr" cx="200" cy="124" r="116" fill="none" stroke="#9875FF" stroke-opacity=".45" stroke-dasharray="40 16 6 16"/>
 
-  <g class="fb beat">
-    <use href="#heart" fill="#0B0D18"/>
-    <use href="#heart" fill="#648BFF" fill-opacity=".3" clip-path="url(#L)"/>
-    <use href="#heart" fill="#9875FF" fill-opacity=".3" clip-path="url(#R)"/>
-    <use href="#heart" fill="none" stroke="url(#gBV)" stroke-width="2.4" stroke-linejoin="round"/>
-    <path d="M200 82 L193 102 L207 120 L195 142 L200 180" fill="none" stroke="#C8C4FF" stroke-width="1.4" stroke-linejoin="round" stroke-opacity=".9"/>
-    <use href="#heart" fill="none" stroke="#C8C4FF" stroke-opacity=".35" transform="translate(200 124) scale(.78) translate(-200 -124)"/>
+  <g transform="translate(200 125) scale(.78) translate(-200 -125)">
+    <g class="fb beat">
+      <!-- soft glow behind the emblem -->
+      <g class="pulse" fill="none" stroke="#9875FF" stroke-width="12" stroke-linecap="round" filter="url(#soft)">
+        <use href="#hl"/><use href="#hr"/>
+      </g>
+      <!-- inner echo line -->
+      <g fill="none" stroke="#C8C4FF" stroke-opacity=".35" stroke-width="1.4" stroke-linecap="round" transform="translate(200 130) scale(.8) translate(-200 -130)">
+        <use href="#hl"/><use href="#hr"/>
+      </g>
+      <!-- heart: thick outline curling into spirals -->
+      <g fill="none" stroke="url(#gBV)" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+        <use href="#hl"/><use href="#hr"/>
+      </g>
+      <!-- light tracing the outline -->
+      <g fill="none" stroke="#ECEBFA" stroke-width="3" stroke-linecap="round">
+        <path class="trace" pathLength="1000" stroke-dasharray="60 940" d="M200,206 C150,170 118,140 118,104 C118,76 140,60 164,62 C184,64 196,80 194,96 C192,108 178,116 168,108 C160,100 168,88 178,92"/>
+        <path class="trace" style="animation-delay:-3.5s" pathLength="1000" stroke-dasharray="60 940" d="M200,206 C250,170 282,140 282,104 C282,76 260,60 236,62 C216,64 204,80 206,96 C208,108 222,116 232,108 C240,100 232,88 222,92"/>
+      </g>
+      <!-- crown -->
+      <path d="M174,57 L170,38 L185,47 L200,32 L215,47 L230,38 L226,57 Z" fill="#0B0D18" stroke="url(#gEdge)" stroke-width="3" stroke-linejoin="round"/>
+      <path d="M174,57 H226" stroke="#C8C4FF" stroke-opacity=".6" stroke-width="2"/>
+      <g fill="#C8C4FF"><circle cx="170" cy="36" r="3"/><circle cx="200" cy="30" r="3"/><circle cx="230" cy="36" r="3"/></g>
+    </g>
   </g>
 
   <g fill="#C8C4FF">
