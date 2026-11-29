@@ -10,7 +10,6 @@ This repository is my personal archive of screenshots from the games I've played
 
 > Games end. Memories don't have to.
 
-<!-- Update the numbers by hand when the collection grows. -->
 <table>
 <tr>
 <td width="50%" valign="top"><pre>// ARCHIVE.OVERVIEW
@@ -25,8 +24,8 @@ player      PLAYER 01 · talitamrf
 interests   worlds · stories · characters
 franchises  Final Fantasy · Kingdom Hearts
             Pokémon
-characters  Yuna · Auron · Cecil
-            Sora · Riku</pre></td>
+characters  Yuna · Aqua · Celes
+            Piplup · Zack</pre></td>
 </tr>
 </table>
 
@@ -36,7 +35,7 @@ characters  Yuna · Auron · Cecil
 <tr>
 <td width="33%" valign="top" align="center">
 <img src="assets/final-fantasy.svg" alt="01 — Final Fantasy" width="90%"><br>
-<sub>Worlds, stories and unforgettable characters.<br>Spira will always hold a special place for me.</sub>
+<sub>Worlds, stories and unforgettable characters.</sub>
 </td>
 <td width="33%" valign="top" align="center">
 <img src="assets/kingdom-hearts.svg" alt="02 — Kingdom Hearts" width="90%"><br>
@@ -49,25 +48,27 @@ characters  Yuna · Auron · Cecil
 </tr>
 </table>
 
-<details>
-<summary><code>CHARACTERS_THAT_STAY</code> — some characters become part of the experience long after the game is over</summary>
+## 03 · CHARACTERES THAT STAYED
 
-- **Yuna** · *Final Fantasy X* — Her determination, the Sending in Kilika and the journey that defined Spira.
-- **Auron** · *Final Fantasy X* — A legendary guardian. *"This is your story."*
-- **Cecil Harvey** · *Final Fantasy IV* — The journey from Dark Knight to Paladin.
-- **Sora** · *Kingdom Hearts* — Kindness, friendship and the strength to keep moving forward.
-- **Riku** · *Kingdom Hearts* — Redemption, self-discovery and the struggle against darkness.
+<table>
+<tr>
+<td width="33%" valign="top" align="center">
+<img src="" alt="" width="90%"><br>
+<sub>Aqua, from Kingdom Hearts.</sub>
+</td>
+<td width="33%" valign="top" align="center">
+<img src="" alt="" width="90%"><br>
+<sub>Yuna, from Final Fantasy X.</sub>
+</td>
+<td width="33%" valign="top" align="center">
+<img src="" alt="" width="90%"><br>
+<sub>Piplup, from Pokémon.</sub>
+</td>
+</tr>
+</table>
 
-</details>
+## 04 · FAVORITE SCREENSHOTS/SELECTED MEMORIES
 
-## 03 · FAVORITE SCREENSHOTS / SELECTED MEMORIES
-
-<!--
-  HOW TO USE: in each slot, replace src="assets/placeholder.svg" with a real screenshot path,
-  e.g. src="kingdom-hearts/YOUR_FILE.jpg" (case-sensitive; write spaces as %20).
-  Then update GAME NAME and the optional description. When all four are done,
-  you can delete assets/placeholder.svg.
--->
 <table>
 <tr>
 <td width="50%" valign="top">
@@ -91,28 +92,25 @@ characters  Yuna · Auron · Cecil
 </tr>
 </table>
 
-## 04 · GAME LIBRARY
+## 05 · GAME LIBRARY
 
-<!-- Luigi's Mansion and Pokémon had no count/status in the original README, so they show "—". -->
 ```text
 FINAL FANTASY ·································· 349 screenshots
 ├─ Final Fantasy III (3D)         069  ██░░░░░░░░░░  ● COMPLETED
 ├─ Final Fantasy IV (3D)          117  ████░░░░░░░░  ● COMPLETED
 ├─ Final Fantasy X / X-2 HD       139  ████░░░░░░░░  ● COMPLETED
-└─ Final Fantasy VII Ever Crisis  024  █░░░░░░░░░░░  ◐ ONGOING
+└─ Final Fantasy VII Ever Crisis  024  █░░░░░░░░░░░  ● COMPLETED
 KINGDOM HEARTS ································· 372 screenshots
 └─ Kingdom Hearts HD 1.5+2.5      372  ████████████  ● COMPLETED
-CHRONO ········································· 078 screenshots
-└─ Chrono Trigger                 078  ███░░░░░░░░░  ● COMPLETED
 OTHER WORLDS ···················································
 ├─ Luigi's Mansion                —
 └─ Pokémon                        —
-TOTAL ······················· 799 screenshots · 5 of 6 completed
+TOTAL ······················· 799 screenshots · 5 of 5 completed
 ```
 
 <sub>Browse the folders: [`final-fantasy`](final-fantasy/) · [`kingdom-hearts`](kingdom-hearts/) · [`luigi-mansion`](luigi-mansion/) · [`pokemon`](pokemon/)</sub>
 
-## 05 · PRESERVATION PROTOCOL
+## 06 · PRESERVATION PROTOCOL
 
 - **`01 EXPORT`** — Screenshots were exported from Steam's local screenshot directory: `userdata/760/remote`
 - **`02 ORGANIZE`** — Files were organized with PowerShell scripts and a standard naming convention: `GAME_NAME_DATE_NUMBER.jpg`
