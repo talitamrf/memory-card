@@ -53,7 +53,7 @@ characters  Yuna · Aqua · Celes
 <table>
 <tr>
 <td width="33%" valign="top" align="center">
-<img src="" alt="" width="90%"><br>
+<img src="https://github.com/talitamrf/artbook-links/blob/main/img/aqua.gif" alt="" width="90%"><br>
 <sub>Aqua, from Kingdom Hearts.</sub>
 </td>
 <td width="33%" valign="top" align="center">
