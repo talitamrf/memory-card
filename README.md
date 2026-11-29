@@ -67,7 +67,7 @@ characters  Yuna · Aqua · Celes
 <sub>Yuna, from Final Fantasy X.</sub>
 </td>
 <td width="33%" valign="top" align="center">
-<img src="assets/"alt="" width="90%"><br>
+<img src="assets/img/piplup.gif"alt="" width="90%"><br>
 <sub>Piplup, from Pokémon.</sub>
 </td>
 </tr>
