@@ -1,16 +1,13 @@
 <div align="center">
-
-<a href="README.md"><kbd>&nbsp;◆ EN&nbsp;</kbd></a>&nbsp;&nbsp;<a href="README.pt-br.md"><kbd>&nbsp;PT-BR&nbsp;</kbd></a>
-
-<br><br>
-
-<img src="assets/banner.svg" alt="MEMORY CARD — personal archive. Some people collect achievements. Some people collect games. I collect memories." width="100%">
-
 <br>
-
+<img src="assets/banner.svg" alt="MEMORY CARD — personal archive. Some people collect achievements. Some people collect games. I collect memories." width="100%">
+<br>
 *Some people collect achievements. Some people collect games. **I collect memories.***
 
+  
 <br>
+
+<a href="README.md"><kbd>&nbsp;◆ EN&nbsp;</kbd></a>&nbsp;&nbsp;<a href="README.pt-br.md"><kbd>&nbsp;PT-BR&nbsp;</kbd></a>
 
 `PERSONAL ARCHIVE` &nbsp;·&nbsp; `DIGITAL PRESERVATION` &nbsp;·&nbsp; `PLAYER 01`
 
