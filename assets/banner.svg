@@ -1,0 +1,220 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 420" width="1200" height="420" role="img" aria-labelledby="t d">
+  <title id="t">MEMORY CARD — personal archive</title>
+  <desc id="d">Animated banner: a game controller with softly pulsing buttons, light tracing its outline and blue-violet energy waves. Some people collect achievements. Some people collect games. I collect memories.</desc>
+
+  <defs>
+    <linearGradient id="gBV" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#648BFF"/><stop offset="1" stop-color="#9875FF"/>
+    </linearGradient>
+    <linearGradient id="gEdge" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#648BFF"/><stop offset=".5" stop-color="#9875FF"/><stop offset="1" stop-color="#C8C4FF"/>
+    </linearGradient>
+    <linearGradient id="gBody" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1D2446"/><stop offset="1" stop-color="#0F1328"/>
+    </linearGradient>
+    <linearGradient id="gSweep" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#C8C4FF" stop-opacity="0"/>
+      <stop offset=".5" stop-color="#C8C4FF" stop-opacity=".24"/>
+      <stop offset="1" stop-color="#C8C4FF" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="glowV"><stop offset="0" stop-color="#9875FF" stop-opacity=".38"/><stop offset="1" stop-color="#9875FF" stop-opacity="0"/></radialGradient>
+    <radialGradient id="glowB"><stop offset="0" stop-color="#648BFF" stop-opacity=".22"/><stop offset="1" stop-color="#648BFF" stop-opacity="0"/></radialGradient>
+    <pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse">
+      <path d="M30 0H0V30" fill="none" stroke="#303858" stroke-opacity=".28"/>
+    </pattern>
+    <pattern id="ticks" width="40" height="6" patternUnits="userSpaceOnUse">
+      <path d="M0 0V6" stroke="#303858" stroke-width="1"/>
+    </pattern>
+    <filter id="soft" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="4"/></filter>
+    <filter id="glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="3" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <clipPath id="frame"><rect x="17" y="17" width="1166" height="386"/></clipPath>
+    <path id="body" d="M-100,-74 C-70,-84 -38,-78 -22,-70 L22,-70 C38,-78 70,-84 100,-74 C140,-62 162,-14 174,44 C184,94 170,120 142,120 C114,120 102,98 86,74 C74,56 58,50 42,50 L-42,50 C-58,50 -74,56 -86,74 C-102,98 -114,120 -142,120 C-170,120 -184,94 -174,44 C-162,-14 -140,-62 -100,-74 Z"/>
+    <clipPath id="bodyClip"><use xlink:href="#body"/></clipPath>
+  </defs>
+
+  <style>
+    .serif{font-family:Georgia,'Times New Roman',serif}
+    .mono{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,'Courier New',monospace}
+    .fb{transform-box:fill-box;transform-origin:center}
+
+    @keyframes spin{to{transform:rotate(360deg)}}
+    @keyframes spinr{to{transform:rotate(-360deg)}}
+    @keyframes trace{to{stroke-dashoffset:-1000}}
+    @keyframes wave{to{stroke-dashoffset:-96}}
+    @keyframes sweep{0%{transform:translateX(-280px) skewX(-20deg)}55%,100%{transform:translateX(300px) skewX(-20deg)}}
+    @keyframes btn{0%,100%{opacity:.06}12%{opacity:.9}34%{opacity:.06}}
+    @keyframes pulse{0%,100%{opacity:.45}50%{opacity:1}}
+    @keyframes breathe{0%,100%{opacity:.7}50%{opacity:1}}
+    @keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-7px)}}
+    @keyframes blk{0%,100%{opacity:.18}45%{opacity:.95}}
+
+    .spin{animation:spin 140s linear infinite}
+    .spinr{animation:spinr 95s linear infinite}
+    .trace{animation:trace 9s linear infinite}
+    .trace2{animation:trace 9s linear infinite;animation-delay:-4.5s}
+    .wave{animation:wave 7s linear infinite}
+    .w2{animation-duration:10s}
+    .w3{animation-duration:12s;animation-direction:reverse}
+    .sweep{animation:sweep 8s ease-in-out infinite}
+    .halo{animation:btn 4.8s ease-in-out infinite}
+    .h2{animation-delay:1.2s}.h3{animation-delay:2.4s}.h4{animation-delay:3.6s}
+    .pulse{animation:pulse 4s ease-in-out infinite}
+    .led{animation:pulse 3s ease-in-out infinite}
+    .breathe{animation:breathe 9s ease-in-out infinite}
+    .fl{animation:float 9s ease-in-out infinite}
+    .fl2{animation-duration:12s;animation-delay:-3s}
+    .fl3{animation-duration:10s;animation-delay:-6s}
+    .blk{animation:blk 4.5s ease-in-out infinite}
+
+    @media (prefers-reduced-motion:reduce){*{animation:none!important}.halo{opacity:.25}}
+  </style>
+
+  <!-- BACKGROUND -->
+  <rect width="1200" height="420" fill="#0B0D18"/>
+  <rect width="1200" height="420" fill="url(#grid)"/>
+
+  <g clip-path="url(#frame)">
+    <circle class="breathe" cx="930" cy="208" r="320" fill="url(#glowV)"/>
+    <circle cx="110" cy="400" r="340" fill="url(#glowB)"/>
+
+    <!-- ORBIT RINGS -->
+    <circle class="fb spin" cx="930" cy="208" r="190" fill="none" stroke="#648BFF" stroke-opacity=".55" stroke-width="1.5" stroke-dasharray="1 9" stroke-linecap="round"/>
+    <circle class="fb spinr" cx="930" cy="208" r="226" fill="none" stroke="#9875FF" stroke-opacity=".4" stroke-dasharray="46 18 6 18"/>
+
+    <!-- ENERGY WAVES -->
+    <g fill="none" stroke-linecap="round">
+      <path class="wave" d="M670 208 C725 160 780 256 835 208 S945 160 1000 208 S1110 256 1165 208 S1220 170 1250 208" stroke="url(#gEdge)" stroke-width="1.6" stroke-dasharray="14 10"/>
+      <path class="wave w2" transform="translate(0 34)" d="M670 208 C725 160 780 256 835 208 S945 160 1000 208 S1110 256 1165 208 S1220 170 1250 208" stroke="#648BFF" stroke-opacity=".5" stroke-dasharray="14 10"/>
+      <path class="wave w3" transform="translate(0 -34)" d="M670 208 C725 160 780 256 835 208 S945 160 1000 208 S1110 256 1165 208 S1220 170 1250 208" stroke="#9875FF" stroke-opacity=".5" stroke-dasharray="14 10"/>
+    </g>
+
+    <!-- FLOATING DATA BLOCKS -->
+    <g fill="none" stroke="#C8C4FF" stroke-opacity=".5">
+      <g class="fl"><rect x="728" y="86" width="10" height="10" transform="rotate(45 733 91)"/></g>
+      <g class="fl fl2"><rect x="1108" y="104" width="8" height="8" stroke="#648BFF"/></g>
+      <g class="fl fl3"><rect x="1090" y="330" width="12" height="12" transform="rotate(45 1096 336)" stroke="#9875FF"/></g>
+      <g class="fl fl2"><rect x="716" y="318" width="8" height="8"/></g>
+      <g class="fl"><path d="M1060 62v10M1055 67h10" stroke="#648BFF"/></g>
+    </g>
+
+    <!-- CONTROLLER -->
+    <g transform="translate(930 208) scale(.95)">
+      <use xlink:href="#body" fill="#000" fill-opacity=".45" transform="translate(0 14)" filter="url(#soft)"/>
+      <path d="M-112,-80 C-98,-98 -58,-100 -34,-84 M112,-80 C98,-98 58,-100 34,-84" fill="none" stroke="#C8C4FF" stroke-opacity=".5" stroke-width="3.5" stroke-linecap="round"/>
+      <use xlink:href="#body" fill="url(#gBody)" stroke="#303858" stroke-width="2"/>
+
+      <!-- surface detail -->
+      <g fill="none" stroke="#648BFF" stroke-opacity=".28" stroke-linecap="round">
+        <path d="M-150,64 C-142,34 -132,8 -120,-14 M150,64 C142,34 132,8 120,-14"/>
+        <path d="M-150,86 l12,-18 M-138,92 l12,-18 M150,86 l-12,-18 M138,92 l-12,-18"/>
+      </g>
+
+      <!-- light sweep -->
+      <g clip-path="url(#bodyClip)"><rect class="sweep" x="-70" y="-120" width="130" height="260" fill="url(#gSweep)"/></g>
+
+      <!-- left stick -->
+      <circle cx="-100" cy="-22" r="25" fill="#0B0D18" stroke="#303858" stroke-width="1.5"/>
+      <circle cx="-100" cy="-22" r="16" fill="#121629" stroke="#648BFF" stroke-opacity=".8"/>
+      <circle cx="-100" cy="-22" r="6" fill="none" stroke="#C8C4FF" stroke-opacity=".5"/>
+      <!-- right stick -->
+      <circle cx="52" cy="14" r="25" fill="#0B0D18" stroke="#303858" stroke-width="1.5"/>
+      <circle class="pulse" cx="52" cy="14" r="16" fill="#121629" stroke="#9875FF"/>
+      <circle cx="52" cy="14" r="6" fill="none" stroke="#C8C4FF" stroke-opacity=".5"/>
+
+      <!-- d-pad -->
+      <g fill="#121629" stroke="#648BFF" stroke-opacity=".8" stroke-width="1.5">
+        <rect x="-58" y="-4" width="12" height="36" rx="3" transform="translate(0 0)"/>
+        <rect x="-70" y="8" width="36" height="12" rx="3"/>
+      </g>
+      <circle cx="-52" cy="14" r="2.5" fill="#C8C4FF" fill-opacity=".6"/>
+
+      <!-- face buttons: halos glow in sequence -->
+      <g filter="url(#soft)">
+        <circle class="halo" cx="100" cy="-44" r="14" fill="#648BFF"/>
+        <circle class="halo h2" cx="122" cy="-22" r="14" fill="#9875FF"/>
+        <circle class="halo h3" cx="100" cy="0" r="14" fill="#C8C4FF"/>
+        <circle class="halo h4" cx="78" cy="-22" r="14" fill="#648BFF"/>
+      </g>
+      <g fill="#121629" stroke-width="1.8">
+        <circle cx="100" cy="-44" r="10" stroke="#648BFF"/>
+        <circle cx="122" cy="-22" r="10" stroke="#9875FF"/>
+        <circle cx="100" cy="0" r="10" stroke="#C8C4FF"/>
+        <circle cx="78" cy="-22" r="10" stroke="#648BFF"/>
+      </g>
+
+      <!-- memory card in the center -->
+      <g>
+        <path d="M-17,-62 H9 L17,-54 V-14 H-17 Z" fill="#0B0D18" stroke="url(#gEdge)" stroke-width="1.8" stroke-linejoin="round"/>
+        <rect x="-11" y="-52" width="22" height="14" fill="none" stroke="#C8C4FF" stroke-opacity=".55"/>
+        <path d="M-11,-33 H11" stroke="#648BFF" stroke-opacity=".6"/>
+        <g class="pulse" fill="#C8C4FF">
+          <rect x="-12" y="-26" width="3" height="9"/><rect x="-6" y="-26" width="3" height="9"/><rect x="0" y="-26" width="3" height="9"/><rect x="6" y="-26" width="3" height="9"/><rect x="12" y="-26" width="3" height="9"/>
+        </g>
+      </g>
+      <rect x="-36" y="-8" width="22" height="6" rx="3" fill="#121629" stroke="#648BFF" stroke-opacity=".6"/>
+      <rect x="14" y="-8" width="22" height="6" rx="3" fill="#121629" stroke="#9875FF" stroke-opacity=".6"/>
+
+      <!-- light tracing the outline -->
+      <path class="trace" pathLength="1000" stroke-dasharray="90 910" fill="none" stroke="url(#gEdge)" stroke-width="3" stroke-linecap="round" filter="url(#glow)" d="M-100,-74 C-70,-84 -38,-78 -22,-70 L22,-70 C38,-78 70,-84 100,-74 C140,-62 162,-14 174,44 C184,94 170,120 142,120 C114,120 102,98 86,74 C74,56 58,50 42,50 L-42,50 C-58,50 -74,56 -86,74 C-102,98 -114,120 -142,120 C-170,120 -184,94 -174,44 C-162,-14 -140,-62 -100,-74 Z"/>
+      <path class="trace2" pathLength="1000" stroke-dasharray="50 950" fill="none" stroke="#C8C4FF" stroke-width="2" stroke-linecap="round" filter="url(#glow)" d="M-100,-74 C-70,-84 -38,-78 -22,-70 L22,-70 C38,-78 70,-84 100,-74 C140,-62 162,-14 174,44 C184,94 170,120 142,120 C114,120 102,98 86,74 C74,56 58,50 42,50 L-42,50 C-58,50 -74,56 -86,74 C-102,98 -114,120 -142,120 C-170,120 -184,94 -174,44 C-162,-14 -140,-62 -100,-74 Z"/>
+    </g>
+
+    <!-- MEMORY BLOCKS -->
+    <g transform="translate(902 366)">
+      <g fill="#648BFF">
+        <rect class="blk" x="0" y="0" width="10" height="10" style="animation-delay:0s"/>
+        <rect class="blk" x="16" y="0" width="10" height="10" style="animation-delay:.3s"/>
+        <rect class="blk" x="32" y="0" width="10" height="10" style="animation-delay:.6s"/>
+        <rect class="blk" x="48" y="0" width="10" height="10" style="animation-delay:.9s"/>
+        <rect class="blk" x="64" y="0" width="10" height="10" style="animation-delay:1.2s"/>
+        <rect class="blk" x="80" y="0" width="10" height="10" style="animation-delay:1.5s"/>
+        <rect class="blk" x="96" y="0" width="10" height="10" style="animation-delay:1.8s"/>
+        <rect class="blk" x="112" y="0" width="10" height="10" style="animation-delay:2.1s"/>
+      </g>
+      <g fill="#9875FF">
+        <rect class="blk" x="128" y="0" width="10" height="10" style="animation-delay:2.4s"/>
+        <rect class="blk" x="144" y="0" width="10" height="10" style="animation-delay:2.7s"/>
+        <rect class="blk" x="160" y="0" width="10" height="10" style="animation-delay:3s"/>
+        <rect class="blk" x="176" y="0" width="10" height="10" style="animation-delay:3.3s"/>
+        <rect class="blk" x="192" y="0" width="10" height="10" style="animation-delay:3.6s"/>
+        <rect class="blk" x="208" y="0" width="10" height="10" style="animation-delay:3.9s"/>
+        <rect class="blk" x="224" y="0" width="10" height="10" style="animation-delay:4.2s"/>
+      </g>
+    </g>
+  </g>
+
+  <!-- FRAME -->
+  <rect x="16" y="16" width="1168" height="388" fill="none" stroke="#303858"/>
+  <rect x="16" y="16" width="1168" height="6" fill="url(#ticks)"/>
+  <rect x="16" y="398" width="1168" height="6" fill="url(#ticks)"/>
+  <g fill="none" stroke="#648BFF" stroke-width="2">
+    <path d="M16 52V16H52M1148 16H1184V52M16 368V404H52M1148 404H1184V368"/>
+  </g>
+
+  <!-- METADATA -->
+  <g class="mono" font-size="12" letter-spacing="3">
+    <text x="64" y="52" fill="#648BFF">PERSONAL ARCHIVE</text>
+    <text x="318" y="52" fill="#C8C4FF" fill-opacity=".7">DIGITAL PRESERVATION</text>
+    <text x="1118" y="52" text-anchor="end" fill="#C8C4FF">PLAYER 01</text>
+  </g>
+  <circle class="led" cx="1136" cy="48" r="3.5" fill="#9875FF"/>
+  <text class="mono" x="64" y="84" font-size="12" letter-spacing="3" fill="#9875FF" fill-opacity=".9">// SAVE_SLOT_01</text>
+
+  <!-- TITLE -->
+  <text class="serif" x="60" y="170" font-size="92" fill="#ECEBFA" letter-spacing="3">MEMORY</text>
+  <text class="serif" x="60" y="254" font-size="92" font-style="italic" fill="url(#gBV)" letter-spacing="3">CARD</text>
+
+  <path d="M64 278H620" stroke="#303858"/>
+  <path class="trace" pathLength="1000" stroke-dasharray="70 930" d="M64 278H620" stroke="url(#gEdge)" stroke-width="2" fill="none"/>
+
+  <g class="serif" font-style="italic" font-size="19">
+    <text x="64" y="308" fill="#C8C4FF" fill-opacity=".8">Some people collect achievements.</text>
+    <text x="64" y="332" fill="#C8C4FF" fill-opacity=".8">Some people collect games.</text>
+    <text x="64" y="356" fill="#ECEBFA" font-weight="bold">I collect memories.</text>
+  </g>
+
+  <text class="mono" x="64" y="388" font-size="11" letter-spacing="2.5" fill="#C8C4FF" fill-opacity=".5">ARCHIVE STATUS · ONGOING</text>
+</svg>
