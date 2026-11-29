@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="400" height="300" role="img" aria-labelledby="t">
+  <title id="t">Final Fantasy — worlds, stories, characters</title>
+  <defs>
+    <linearGradient id="gBV" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#648BFF"/><stop offset="1" stop-color="#9875FF"/></linearGradient>
+    <linearGradient id="gEdge" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#648BFF"/><stop offset=".5" stop-color="#9875FF"/><stop offset="1" stop-color="#C8C4FF"/></linearGradient>
+    <radialGradient id="glow"><stop offset="0" stop-color="#9875FF" stop-opacity=".4"/><stop offset="1" stop-color="#9875FF" stop-opacity="0"/></radialGradient>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#303858" stroke-opacity=".3"/></pattern>
+  </defs>
+  <style>
+    .serif{font-family:Georgia,"Times New Roman",serif}
+    .mono{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,"Courier New",monospace}
+    .fb{transform-box:fill-box;transform-origin:center}
+    @keyframes flow{to{stroke-dashoffset:-48}}
+    @keyframes pulse{0%,100%{opacity:.4}50%{opacity:1}}
+    @keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
+    @keyframes twinkle{0%,100%{opacity:.25;transform:scale(.8)}50%{opacity:1;transform:scale(1)}}
+    @keyframes ripple{0%{transform:scale(.55);opacity:0}25%{opacity:.9}100%{transform:scale(1.25);opacity:0}}
+    .flow{animation:flow 5s linear infinite}
+    .pulse{animation:pulse 4s ease-in-out infinite}
+    .float{animation:float 7s ease-in-out infinite}
+    .tw{animation:twinkle 5s ease-in-out infinite}.tw2{animation-delay:-1.7s}.tw3{animation-delay:-3.2s}
+    .rip{animation:ripple 6s ease-out infinite}.rip2{animation-delay:-2s}.rip3{animation-delay:-4s}
+    @media (prefers-reduced-motion:reduce){*{animation:none!important}}
+  </style>
+  <rect width="400" height="300" fill="#121629"/><rect width="400" height="300" fill="url(#grid)"/>
+  <rect x=".5" y=".5" width="399" height="299" fill="none" stroke="#303858"/>
+  <path d="M0 22V0H22M378 0H400V22M0 278V300H22M378 300H400V278" fill="none" stroke="#648BFF" stroke-width="2"/>
+  <circle cx="200" cy="120" r="130" fill="url(#glow)"/>
+  <g class="mono" font-size="10" letter-spacing="2.5"><text x="30" y="38" fill="#648BFF">FRANCHISE 01</text><text x="370" y="38" text-anchor="end" fill="#C8C4FF" fill-opacity=".6">TOP 03</text></g>
+
+  <!-- water ripples (Spira) -->
+  <g fill="none" stroke="#648BFF" stroke-width="1.2">
+    <ellipse class="fb rip" cx="200" cy="196" rx="86" ry="9"/>
+    <ellipse class="fb rip rip2" cx="200" cy="196" rx="86" ry="9"/>
+    <ellipse class="fb rip rip3" cx="200" cy="196" rx="86" ry="9"/>
+  </g>
+  <!-- orbit -->
+  <ellipse class="fb pulse" cx="200" cy="124" rx="84" ry="20" transform="rotate(-18 200 124)" fill="none" stroke="#9875FF" stroke-dasharray="3 7" stroke-opacity=".8"/>
+  <!-- crystal -->
+  <g class="float">
+    <path d="M200 58 L238 124 L200 190 L162 124 Z" fill="#161B38" stroke="url(#gEdge)" stroke-width="2" stroke-linejoin="round"/>
+    <path d="M200 58 L200 190 M162 124 H238 M200 58 L218 124 L200 190 L182 124 Z" fill="none" stroke="#C8C4FF" stroke-opacity=".5"/>
+    <path d="M200 58 L238 124 L218 124 Z" fill="#648BFF" fill-opacity=".35"/>
+    <path d="M200 190 L162 124 L182 124 Z" fill="#9875FF" fill-opacity=".35"/>
+  </g>
+  <ellipse class="fb pulse" cx="200" cy="124" rx="84" ry="20" transform="rotate(-18 200 124)" fill="none" stroke="#C8C4FF" stroke-opacity=".5" stroke-dasharray="26 400"/>
+  <g fill="#C8C4FF"><circle class="tw" cx="96" cy="86" r="1.6"/><circle class="tw tw2" cx="314" cy="70" r="1.6"/><circle class="tw tw3" cx="324" cy="150" r="1.6"/><circle class="tw tw2" cx="82" cy="156" r="1.6"/></g>
+
+  <text class="serif" x="200" y="240" text-anchor="middle" font-size="31" fill="#ECEBFA" letter-spacing="1.5">FINAL FANTASY</text>
+  <path d="M120 254H280" stroke="#303858"/><path class="flow" d="M120 254H280" stroke="url(#gEdge)" stroke-width="1.5" stroke-dasharray="14 34"/>
+  <text class="mono" x="200" y="276" text-anchor="middle" font-size="10" letter-spacing="2.5" fill="#C8C4FF" fill-opacity=".75">WORLDS · STORIES · CHARACTERS</text>
+</svg>
