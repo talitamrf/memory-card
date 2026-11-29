@@ -82,8 +82,8 @@ characters  Yuna · Aqua · Celes
 <sub><code>MEMORY_001</code> · <b>Kingdom Hearts: Birth by Sleep</b> — Aqua falls into the Realm of Darkness</sub>
 </td>
 <td width="50%" valign="top">
-<img src="assets/placeholder.svg" alt="MEMORY_002 — GAME NAME" width="100%"><br>
-<sub><code>MEMORY_002</code> · <b>GAME NAME</b> — short description (optional)</sub>
+<img src="final-fantasy/ffx/20260308035333_1.jpg" alt="MEMORY_002 — GAME NAME" width="100%"><br>
+<sub><code>MEMORY_002</code> · <b>Final Fantasy X</b> — Yuna says goodbye to Tidus.</sub>
 </td>
 </tr>
 <tr>
