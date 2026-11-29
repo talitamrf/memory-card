@@ -4,6 +4,12 @@
 <code>PERSONAL ARCHIVE</code> &nbsp;·&nbsp; <code>DIGITAL PRESERVATION</code> &nbsp;·&nbsp; <code>PLAYER 01</code>
 </p>
 
+## LIVING ARCHIVE
+
+This repository is continuously updated as I capture new gaming memories. The collection grows over time, and its organization and preservation guidelines may evolve alongside it.
+
+---
+
 ## 01 · ARCHIVE OVERVIEW
 
 This repository is my personal archive of screenshots from the games I've played. Each folder is a different adventure, keeping the moments I wanted to remember long after the credits rolled. It started as a way to protect my screenshots before upgrading my SSD, and became a collection of worlds I've explored, characters I've met and stories that stayed with me.
@@ -18,7 +24,7 @@ content       memorable game moments
 platform      Steam
 organization  one folder per adventure
 preservation  ongoing
-archive       799 screenshots · 5/6 completed</pre></td>
+archive       799 screenshots · 5/5 completed</pre></td>
 <td width="50%" valign="top"><pre>// PLAYER.PROFILE
 player      PLAYER 01 · talitamrf
 interests   worlds · stories · characters
@@ -48,7 +54,7 @@ characters  Yuna · Aqua · Celes
 </tr>
 </table>
 
-## 03 · CHARACTERES THAT STAYED
+## 03 · CHARACTERS THAT STAYED
 
 <table>
 <tr>
@@ -112,10 +118,10 @@ TOTAL ······················· 799 screenshots · 5 of 5 c
 
 ## 06 · PRESERVATION PROTOCOL
 
-- **`01 EXPORT`** — Screenshots were exported from Steam's local screenshot directory: `userdata/760/remote`
-- **`02 ORGANIZE`** — Files were organized with PowerShell scripts and a standard naming convention: `GAME_NAME_DATE_NUMBER.jpg`
-- **`03 PRESERVE`** — This archive keeps screenshots organized independently of local storage, hardware upgrades or game reinstallations.
-
+- **01 EXPORT** — Screenshots were exported from Steam's local screenshot directory: `userdata/760/remote`
+- **02 ORGANIZE** — Screenshots are manually reviewed and organized into folders according to their respective games.
+- **03 PRESERVE** — This archive keeps screenshots organized independently of local storage, hardware upgrades or game reinstallations.
+  
 ---
 
 <p align="center">
