@@ -78,8 +78,8 @@ characters  Yuna · Aqua · Celes
 <table>
 <tr>
 <td width="50%" valign="top">
-<img src="assets/placeholder.svg" alt="MEMORY_001 — GAME NAME" width="100%"><br>
-<sub><code>MEMORY_001</code> · <b>GAME NAME</b> — short description (optional)</sub>
+<img src="kingdom-hearts/kh: bbs/aqua 💙/20260729103134_1.jpg" alt="MEMORY_001 — GAME NAME" width="100%"><br>
+<sub><code>MEMORY_001</code> · <b>Kingdom Hearts: Birth by Sleep</b> — Aqua falls into the Realm of Darkness</sub>
 </td>
 <td width="50%" valign="top">
 <img src="assets/placeholder.svg" alt="MEMORY_002 — GAME NAME" width="100%"><br>
