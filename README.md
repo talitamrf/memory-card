@@ -57,7 +57,7 @@ characters  Yuna · Aqua · Celes
 <sub>Aqua, from Kingdom Hearts.</sub>
 </td>
 <td width="33%" valign="top" align="center">
-<img src="" alt="" width="90%"><br>
+<img src="https://64.media.tumblr.com/b8374eb680d66a62a70d48691e813c0c/f71671b067f5d1b3-cd/s500x750/e466008212b609a439e8d9f247c66dd6b2df1f12.gif" alt="" width="90%"><br>
 <sub>Yuna, from Final Fantasy X.</sub>
 </td>
 <td width="33%" valign="top" align="center">
