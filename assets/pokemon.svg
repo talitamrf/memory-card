@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="400" height="300" role="img" aria-labelledby="t">
+  <title id="t">Pokémon — exploration, discovery</title>
+  <defs>
+    <linearGradient id="gBV" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#648BFF"/><stop offset="1" stop-color="#9875FF"/></linearGradient>
+    <linearGradient id="gEdge" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#648BFF"/><stop offset=".5" stop-color="#9875FF"/><stop offset="1" stop-color="#C8C4FF"/></linearGradient>
+    <radialGradient id="glow"><stop offset="0" stop-color="#9875FF" stop-opacity=".4"/><stop offset="1" stop-color="#9875FF" stop-opacity="0"/></radialGradient>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#303858" stroke-opacity=".3"/></pattern>
+    <linearGradient id="gTop" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#648BFF"/><stop offset="1" stop-color="#9875FF"/></linearGradient>
+  </defs>
+  <style>
+    .serif{font-family:Georgia,"Times New Roman",serif}
+    .mono{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,"Courier New",monospace}
+    .fb{transform-box:fill-box;transform-origin:center}
+    @keyframes spin{to{transform:rotate(360deg)}}
+    @keyframes spinr{to{transform:rotate(-360deg)}}
+    @keyframes flow{to{stroke-dashoffset:-48}}
+    @keyframes pulse{0%,100%{opacity:.4}50%{opacity:1}}
+    @keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
+    @keyframes twinkle{0%,100%{opacity:.25;transform:scale(.8)}50%{opacity:1;transform:scale(1)}}
+    .spin{animation:spin 90s linear infinite}.spinr{animation:spinr 70s linear infinite}
+    .flow{animation:flow 5s linear infinite}
+    .pulse{animation:pulse 4s ease-in-out infinite}
+    .float{animation:float 7s ease-in-out infinite}
+    .tw{animation:twinkle 5s ease-in-out infinite}.tw2{animation-delay:-1.7s}.tw3{animation-delay:-3.2s}
+    @media (prefers-reduced-motion:reduce){*{animation:none!important}}
+  </style>
+  <rect width="400" height="300" fill="#121629"/><rect width="400" height="300" fill="url(#grid)"/>
+  <rect x=".5" y=".5" width="399" height="299" fill="none" stroke="#303858"/>
+  <path d="M0 22V0H22M378 0H400V22M0 278V300H22M378 300H400V278" fill="none" stroke="#648BFF" stroke-width="2"/>
+  <circle cx="200" cy="120" r="130" fill="url(#glow)"/>
+  <g class="mono" font-size="10" letter-spacing="2.5"><text x="30" y="38" fill="#648BFF">FRANCHISE 03</text><text x="370" y="38" text-anchor="end" fill="#C8C4FF" fill-opacity=".6">TOP 03</text></g>
+
+  <circle class="fb spin" cx="200" cy="120" r="96" fill="none" stroke="#648BFF" stroke-opacity=".6" stroke-dasharray="1 9" stroke-width="1.5" stroke-linecap="round"/>
+  <!-- orbiting discovery dots -->
+  <g class="fb spinr" style="animation-duration:40s"><circle cx="200" cy="12" r="3.5" fill="#C8C4FF"/><circle cx="296" cy="120" r="2.5" fill="#648BFF" opacity=".0"/><circle cx="104" cy="120" r="3" fill="#9875FF"/></g>
+
+  <!-- capsule sphere -->
+  <g class="float">
+    <path d="M142 120 A58 58 0 0 1 258 120 Z" fill="url(#gTop)" fill-opacity=".85"/>
+    <path d="M142 120 A58 58 0 0 0 258 120 Z" fill="#161B38"/>
+    <circle cx="200" cy="120" r="58" fill="none" stroke="url(#gEdge)" stroke-width="2.4"/>
+    <path d="M142 120H258" stroke="#0B0D18" stroke-width="9"/>
+    <path d="M142 120H258" stroke="#C8C4FF" stroke-opacity=".55" stroke-width="1"/>
+    <circle cx="200" cy="120" r="17" fill="#0B0D18" stroke="#C8C4FF" stroke-width="2"/>
+    <circle class="pulse" cx="200" cy="120" r="8" fill="#648BFF"/>
+    <path d="M160 88 A48 48 0 0 1 188 72" fill="none" stroke="#ECEBFA" stroke-opacity=".6" stroke-width="2.5" stroke-linecap="round"/>
+    <path d="M168 162 A52 52 0 0 0 232 162" fill="none" stroke="#648BFF" stroke-opacity=".5" stroke-width="1.2" stroke-dasharray="2 5"/>
+  </g>
+
+  <!-- exploration route -->
+  <path class="flow" d="M60 206 C110 186 140 216 190 200 S280 186 336 204" fill="none" stroke="url(#gEdge)" stroke-width="1.6" stroke-dasharray="6 8" stroke-linecap="round"/>
+  <circle cx="60" cy="206" r="3" fill="none" stroke="#648BFF"/>
+  <path d="M336 204 m-5 0 a5 5 0 1 0 10 0 a5 5 0 1 0 -10 0" fill="none" stroke="#C8C4FF" stroke-width="1.4"/><circle class="pulse" cx="336" cy="204" r="2" fill="#C8C4FF"/>
+
+  <g fill="#C8C4FF"><circle class="tw" cx="88" cy="70" r="1.6"/><circle class="tw tw2" cx="320" cy="82" r="1.6"/><circle class="tw tw3" cx="326" cy="150" r="1.6"/></g>
+
+  <text class="serif" x="200" y="240" text-anchor="middle" font-size="31" fill="#ECEBFA" letter-spacing="1.5">POKÉMON</text>
+  <path d="M120 254H280" stroke="#303858"/><path class="flow" d="M120 254H280" stroke="url(#gEdge)" stroke-width="1.5" stroke-dasharray="14 34"/>
+  <text class="mono" x="200" y="276" text-anchor="middle" font-size="10" letter-spacing="2.5" fill="#C8C4FF" fill-opacity=".75">EXPLORATION · DISCOVERY</text>
+</svg>
