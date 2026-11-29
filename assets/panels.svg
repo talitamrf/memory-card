@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 250" width="1200" height="250" role="img" aria-label="Archive overview and player profile">
+  <style>.mono{font-family:'JetBrains Mono','Fira Code',Consolas,'Courier New',monospace}</style>
+  <rect width="1200" height="250" fill="#090b14"/>
+  <g>
+    <rect x="20" y="10" width="570" height="230" fill="#0d1020" stroke="#262d5a"/>
+    <text x="44" y="46" class="mono" font-size="16" fill="#e6e8ff">$ archive / overview</text>
+    <line x1="44" y1="58" x2="566" y2="58" stroke="#262d5a" stroke-dasharray="3 4"/>
+    <g class="mono" font-size="15">
+      <text x="44" y="94" fill="#38d6ff">•</text><text x="64" y="94" fill="#8a93c4">type</text><text x="220" y="94" fill="#dfe3ff">personal archive</text>
+      <text x="44" y="127" fill="#38d6ff">•</text><text x="64" y="127" fill="#8a93c4">content</text><text x="220" y="127" fill="#dfe3ff">gameplay screenshots</text>
+      <text x="44" y="160" fill="#38d6ff">•</text><text x="64" y="160" fill="#8a93c4">platform</text><text x="220" y="160" fill="#dfe3ff">PC / Steam</text>
+      <text x="44" y="193" fill="#38d6ff">•</text><text x="64" y="193" fill="#8a93c4">organization</text><text x="220" y="193" fill="#dfe3ff">one folder per game</text>
+      <text x="44" y="226" fill="#38d6ff">•</text><text x="64" y="226" fill="#8a93c4">preservation</text><text x="220" y="226" fill="#a78bfa">active</text>
+    </g>
+  </g>
+  <g>
+    <rect x="610" y="10" width="570" height="230" fill="#0d1020" stroke="#262d5a"/>
+    <text x="634" y="46" class="mono" font-size="16" fill="#e6e8ff">$ player / whoami</text>
+    <line x1="634" y1="58" x2="1156" y2="58" stroke="#262d5a" stroke-dasharray="3 4"/>
+    <g class="mono" font-size="15">
+      <text x="634" y="94" fill="#a06bff">•</text><text x="654" y="94" fill="#8a93c4">player</text><text x="830" y="94" fill="#dfe3ff">Talita</text>
+      <text x="634" y="127" fill="#a06bff">•</text><text x="654" y="127" fill="#8a93c4">interest</text><text x="830" y="127" fill="#dfe3ff">gaming &amp; stories</text>
+      <text x="634" y="160" fill="#a06bff">•</text><text x="654" y="160" fill="#8a93c4">favorite_world</text><text x="830" y="160" fill="#dfe3ff">Spira</text>
+      <text x="634" y="193" fill="#a06bff">•</text><text x="654" y="193" fill="#8a93c4">favorite_character</text><text x="830" y="193" fill="#dfe3ff">Yuna</text>
+      <text x="634" y="226" fill="#a06bff">•</text><text x="654" y="226" fill="#8a93c4">status</text><text x="830" y="226" fill="#38d6ff">exploring</text>
+    </g>
+  </g>
+</svg>
