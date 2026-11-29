@@ -190,45 +190,7 @@ TOTAL  799 screenshots · 5 of 6 games completed
 
 ---
 
-## 05 · GAME JOURNAL
-
-<details open>
-<summary><b>Final Fantasy IV — 3D Remake</b> &nbsp;·&nbsp; <code>MAY 2026</code></summary>
-
-<br>
-
-**Quest log**
-
-- Mt. Ordeals
-- The Four Archfiends
-- The journey to the Moon
-
-**Personal notes**
-
-> The 3D remake brought the classic story to life with voiced cutscenes and a memorable visual redesign.
-
-</details>
-
-<details>
-<summary><b>Kingdom Hearts HD 1.5+2.5 ReMIX</b> &nbsp;·&nbsp; <code>MAY – JULY 2026</code></summary>
-
-<br>
-
-**Quest log**
-
-- Traverse Town
-- Hollow Bastion
-- Sephiroth battles in KH1 & KH2
-
-**Personal notes**
-
-> One of the most memorable gaming journeys I've experienced. A collection of stories, worlds and characters that made these screenshots worth preserving.
-
-</details>
-
----
-
-## 06 · PRESERVATION PROTOCOL
+## 05 · PRESERVATION PROTOCOL
 
 **`STEP 01` — Export.** Screenshots were exported from Steam's local screenshot directory:
 
