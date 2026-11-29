@@ -89,7 +89,7 @@ characters  Yuna · Aqua · Celes
 <tr>
 <td width="50%" valign="top">
 <img src="assets/placeholder.svg" alt="MEMORY_003 — GAME NAME" width="100%"><br>
-<sub><code>MEMORY_003</code> · <b>GAME NAME</b> — short description (optional)</sub>
+<sub><code>MEMORY_003</code> · <b>Crisis Core: Final Fantasy VII</b> — A Moment Between Us.</sub>
 </td>
 <td width="50%" valign="top">
 <img src="luigi-mansion/Captura de Tela (340).png" alt="MEMORY_004 — GAME NAME" width="100%"><br>
