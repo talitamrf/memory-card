@@ -129,5 +129,5 @@ TOTAL ······················· 1.002 screenshots · 6/6 co
 <strong>SAVE DATA PRESERVED.</strong><br>
 <em>Every screenshot is a memory of a world that once felt real.</em><br>
 <a href="README.md"><kbd>&nbsp;◆ EN&nbsp;</kbd></a>&nbsp;&nbsp;<a href="README.pt-br.md"><kbd>&nbsp;PT-BR&nbsp;</kbd></a><br>
-<sub>made with love · updated throughout my gaming journey</sub><br>
+<sub>made with love · ♡ </sub><br>
 </p>
