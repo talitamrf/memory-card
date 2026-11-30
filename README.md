@@ -24,7 +24,7 @@ content       memorable game moments
 platform      Steam
 organization  one folder per adventure
 preservation  ongoing
-archive       799 screenshots · 5/5 completed</pre></td>
+archive       1.057 screenshots · 6/6 completed</pre></td>
 <td width="50%" valign="top"><pre>// PLAYER.PROFILE
 player      PLAYER 01 · talitamrf
 interests   worlds · stories · characters
@@ -110,9 +110,9 @@ FINAL FANTASY ·································
 KINGDOM HEARTS ································· 372 screenshots
 └─ Kingdom Hearts HD 1.5+2.5      372  ████████████  ● COMPLETED
 OTHER WORLDS ···················································
-├─ Luigi's Mansion                08   █░░░░░░░░░░░  ● COMPLETED
-└─ Pokémon                        —                  ● COMPLETED
-TOTAL ······················· 1.002 screenshots · 6/6 completed
+├─ Luigi's Mansion                008  █░░░░░░░░░░░  ● COMPLETED
+└─ Pokémon                        047  ██░░░░░░░░░░  ● COMPLETED
+TOTAL ······················· 1.057 screenshots · 6/6 completed
 ```
 
 <sub>Browse the folders: [`final-fantasy`](final-fantasy/) · [`kingdom-hearts`](kingdom-hearts/) · [`luigi-mansion`](luigi-mansion/) · [`pokemon`](pokemon/)</sub>
