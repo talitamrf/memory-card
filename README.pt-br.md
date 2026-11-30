@@ -4,29 +4,34 @@
 <code>ARQUIVO PESSOAL</code> &nbsp;·&nbsp; <code>PRESERVAÇÃO DIGITAL</code> &nbsp;·&nbsp; <code>PLAYER 01</code>
 </p>
 
+## ✦ ARQUIVO EM CONSTANTE EVOLUÇÃO
+
+Este repositório é atualizado conforme novas memórias são registradas nos jogos. A coleção cresce com o tempo, e sua organização e diretrizes de preservação podem evoluir junto com ela.
+
+---
+
 ## 01 · VISÃO GERAL DO ARQUIVO
 
 Este repositório é meu arquivo pessoal de screenshots dos jogos que joguei. Cada pasta é uma aventura diferente, guardando os momentos que eu quis lembrar muito depois dos créditos finais. Tudo começou como uma forma de proteger meus screenshots antes de trocar meu SSD, e se tornou uma coleção de mundos que explorei, personagens que conheci e histórias que ficaram comigo.
 
 > Jogos terminam. Memórias não precisam terminar.
 
-<!-- Atualize os números manualmente quando a coleção crescer. -->
 <table>
 <tr>
-<td width="50%" valign="top"><pre>// ARCHIVE.OVERVIEW
-collection    screenshots
-content       momentos marcantes de jogos
-platform      Steam
-organization  uma pasta por aventura
-preservation  em andamento
-archive       799 screenshots · 5/6 concluídos</pre></td>
-<td width="50%" valign="top"><pre>// PLAYER.PROFILE
-player      PLAYER 01 · talitamrf
-interests   mundos · histórias · personagens
-franchises  Final Fantasy · Kingdom Hearts
+<td width="50%" valign="top"><pre>// ARQUIVO.VISÃO GERAL
+coleção      capturas de tela
+conteúdo     momentos marcantes de jogos
+plataforma   Steam
+organização  uma pasta por aventura
+preservação  em andamento
+arquivo      1.002 capturas de tela · 6/6 concluídos</pre></td>
+<td width="50%" valign="top"><pre>// PERFIL.DO.JOGADOR
+jogador     Jogadora 01 · talitamrf
+interesses  mundos · histórias · personagens
+franquias   Final Fantasy · Kingdom Hearts
             Pokémon
-characters  Yuna · Auron · Cecil
-            Sora · Riku</pre></td>
+personagens Yuna · Aqua · Celes
+            Piplup · Zack</pre></td>
 </tr>
 </table>
 
@@ -36,7 +41,7 @@ characters  Yuna · Auron · Cecil
 <tr>
 <td width="33%" valign="top" align="center">
 <img src="assets/final-fantasy.svg" alt="01 — Final Fantasy" width="90%"><br>
-<sub>Mundos, histórias e personagens marcantes.<br>Spira sempre terá um lugar especial para mim.</sub>
+<sub>Mundos, histórias e personagens marcantes.</sub>
 </td>
 <td width="33%" valign="top" align="center">
 <img src="assets/kingdom-hearts.svg" alt="02 — Kingdom Hearts" width="90%"><br>
@@ -49,80 +54,79 @@ characters  Yuna · Auron · Cecil
 </tr>
 </table>
 
-<details>
-<summary><code>CHARACTERS_THAT_STAY</code> — alguns personagens fazem parte da experiência muito depois do fim do jogo</summary>
+## 03 · PERSONAGENS QUE PERMANECERAM
 
-- **Yuna** · *Final Fantasy X* — Sua determinação, o Envio em Kilika e a jornada que definiu Spira.
-- **Auron** · *Final Fantasy X* — Um guardião lendário. *"Esta é a sua história."*
-- **Cecil Harvey** · *Final Fantasy IV* — A jornada de Cavaleiro Negro a Paladino.
-- **Sora** · *Kingdom Hearts* — Bondade, amizade e a força para continuar seguindo em frente.
-- **Riku** · *Kingdom Hearts* — Redenção, autodescoberta e a luta contra a escuridão.
+<table>
+<tr>
+<td width="33%" valign="top" align="center">
+<img src="https://github.com/talitamrf/artbook-links/blob/main/img/aqua.gif" height="160px"><br>
+<sub>Aqua, de Kingdom Hearts.</sub>
+</td>
+<td width="33%" valign="top" align="center">
+<img src="https://64.media.tumblr.com/b8374eb680d66a62a70d48691e813c0c/f71671b067f5d1b3-cd/s500x750/e466008212b609a439e8d9f247c66dd6b2df1f12.gif" height="160px"><br>
+<sub>Yuna, de Final Fantasy X.</sub>
+</td>
+<td width="33%" valign="top" align="center">
+<img src="assets/img/piplup.gif" height="160px"><br>
+<sub>Piplup, de Pokémon.</sub>
+</td>
+</tr>
+</table>
 
-</details>
+## 04 · CAPTURAS DE TELA FAVORITAS
 
-## 03 · SCREENSHOTS FAVORITOS / MEMÓRIAS SELECIONADAS
-
-<!--
-  COMO USAR: em cada espaço, troque src="assets/placeholder.svg" pelo caminho real de um screenshot,
-  por exemplo src="kingdom-hearts/SEU_ARQUIVO.jpg" (diferencia maiúsculas; espaços viram %20).
-  Depois atualize NOME DO JOGO e a descrição opcional. Quando os quatro estiverem prontos,
-  você pode apagar assets/placeholder.svg.
--->
 <table>
 <tr>
 <td width="50%" valign="top">
-<img src="assets/placeholder.svg" alt="MEMORY_001 — NOME DO JOGO" width="100%"><br>
-<sub><code>MEMORY_001</code> · <b>NOME DO JOGO</b> — descrição curta (opcional)</sub>
+<img src="kingdom-hearts/kh: bbs/aqua 💙/20260729103134_1.jpg" alt="MEMORY_001 — GAME NAME" width="100%"><br>
+<sub><code>MEMORY_001</code> · <b>Kingdom Hearts: Birth by Sleep</b> — Aqua cai no Reino das Trevas.</sub>
 </td>
 <td width="50%" valign="top">
-<img src="assets/placeholder.svg" alt="MEMORY_002 — NOME DO JOGO" width="100%"><br>
-<sub><code>MEMORY_002</code> · <b>NOME DO JOGO</b> — descrição curta (opcional)</sub>
+<img src="final-fantasy/ffx/20260308035333_1.jpg" alt="MEMORY_002 — GAME NAME" width="100%"><br>
+<sub><code>MEMORY_002</code> · <b>Final Fantasy X</b> — Yuna se despede de Tidus.</sub>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<img src="assets/placeholder.svg" alt="MEMORY_003 — NOME DO JOGO" width="100%"><br>
-<sub><code>MEMORY_003</code> · <b>NOME DO JOGO</b> — descrição curta (opcional)</sub>
+<img src="final-fantasy/ccff7 (psp)/20260924022535_1.jpg" alt="MEMORY_003 — GAME NAME" width="100%"><br>
+<sub><code>MEMORY_003</code> · <b>Crisis Core: Final Fantasy VII</b> — Um momento entre nós.</sub>
 </td>
 <td width="50%" valign="top">
-<img src="assets/placeholder.svg" alt="MEMORY_004 — NOME DO JOGO" width="100%"><br>
-<sub><code>MEMORY_004</code> · <b>NOME DO JOGO</b> — descrição curta (opcional)</sub>
+<img src="luigi-mansion/Captura de Tela (340).png" alt="MEMORY_004 — GAME NAME" width="100%"><br>
+<sub><code>MEMORY_004</code> · <b>Luigi's Mansion</b> — Luigi salva seu irmão Mario </sub>
 </td>
 </tr>
 </table>
 
 ## 04 · BIBLIOTECA DE JOGOS
 
-<!-- Luigi's Mansion e Pokémon não tinham quantidade/status no README original, por isso aparecem com "—". -->
 ```text
-FINAL FANTASY ····································· 349 screenshots
+FINAL FANTASY ·································· 630 capturas de tela
 ├─ Final Fantasy III (3D)         069  ██░░░░░░░░░░  ● CONCLUÍDO
 ├─ Final Fantasy IV (3D)          117  ████░░░░░░░░  ● CONCLUÍDO
 ├─ Final Fantasy X / X-2 HD       139  ████░░░░░░░░  ● CONCLUÍDO
-└─ Final Fantasy VII Ever Crisis  024  █░░░░░░░░░░░  ◐ EM ANDAMENTO
-KINGDOM HEARTS ···································· 372 screenshots
+└─ Final Fantasy VII Ever Crisis  024  █░░░░░░░░░░░  ● CONCLUÍDO
+└─ Crisis Core: Final Fantasy VII 281  ████████░░    ● CONCLUÍDO
+KINGDOM HEARTS ································· 372 capturas de tela
 └─ Kingdom Hearts HD 1.5+2.5      372  ████████████  ● CONCLUÍDO
-CHRONO ············································ 078 screenshots
-└─ Chrono Trigger                 078  ███░░░░░░░░░  ● CONCLUÍDO
-OUTROS MUNDOS ·····················································
-├─ Luigi's Mansion                —
-└─ Pokémon                        —
-TOTAL ························· 799 screenshots · 5 de 6 concluídos
+OTHER WORLDS ···················································
+├─ Luigi's Mansion                08   █░░░░░░░░░░░  ● COMPLETED
+└─ Pokémon                        —                  ● CONCLUÍDO
+TOTAL ······················· 1.002 capturas de tela · 6/6 completos
 ```
 
 <sub>Navegue pelas pastas: [`final-fantasy`](final-fantasy/) · [`kingdom-hearts`](kingdom-hearts/) · [`luigi-mansion`](luigi-mansion/) · [`pokemon`](pokemon/)</sub>
 
 ## 05 · PROTOCOLO DE PRESERVAÇÃO
 
-- **`01 EXPORTAR`** — Os screenshots foram exportados da pasta local de screenshots do Steam: `userdata/760/remote`
-- **`02 ORGANIZAR`** — Os arquivos foram organizados com scripts PowerShell e um padrão de nomenclatura: `GAME_NAME_DATE_NUMBER.jpg`
-- **`03 PRESERVAR`** — Este arquivo mantém os screenshots organizados independentemente de armazenamento local, upgrades de hardware ou reinstalação de jogos.
-
+- **`01 EXPORTAR`** — As capturas de tela foram exportadas do diretório local do Steam: userdata/760/remote.
+- **`02 ORGANIZAR`** — As capturas de tela são revisadas manualmente e organizadas em pastas, de acordo com seus respectivos jogos.
+- **`03 PRESERVAR`** — Este arquivo mantém as capturas de tela organizadas, independentemente de armazenamento local, atualizações de hardware ou reinstalações de jogos.
 ---
 
 <p align="center">
-<strong>SAVE DATA PRESERVED.</strong><br>
-<em>Cada screenshot é a memória de um mundo que um dia pareceu real.</em><br>
+<strong>DADOS DE SALVAMENTO PRESERVADOS.</strong><br>
+<em>Cada capturas de tela é a memória de um mundo que um dia pareceu real.</em><br>
 <a href="README.md"><kbd>&nbsp;EN&nbsp;</kbd></a>&nbsp;&nbsp;<a href="README.pt-br.md"><kbd>&nbsp;◆ PT-BR&nbsp;</kbd></a><br>
-<sub>feito com amor · atualizado ao longo da minha jornada nos jogos</sub><br>
+<sub>feito com amor · ♡ </sub><br>
 </p>
