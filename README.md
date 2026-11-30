@@ -88,7 +88,7 @@ characters  Yuna · Aqua · Celes
 </tr>
 <tr>
 <td width="50%" valign="top">
-<img src="final-fantasy/ccff7 (psp)/20260924232021_1.jpg" alt="MEMORY_003 — GAME NAME" width="100%"><br>
+<img src="final-fantasy/ccff7 (psp)/20260924022535_1.jpg" alt="MEMORY_003 — GAME NAME" width="100%"><br>
 <sub><code>MEMORY_003</code> · <b>Crisis Core: Final Fantasy VII</b> — A Moment Between.</sub>
 </td>
 <td width="50%" valign="top">
