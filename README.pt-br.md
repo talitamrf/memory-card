@@ -24,7 +24,7 @@ conteúdo     momentos marcantes de jogos
 plataforma   Steam
 organização  uma pasta por aventura
 preservação  em andamento
-arquivo      1.002 capturas de tela · 6/6 concluídos</pre></td>
+arquivo      1.057 capturas de tela · 6/6 concluídos</pre></td>
 <td width="50%" valign="top"><pre>// PERFIL.DO.JOGADOR
 jogador     Jogadora 01 · talitamrf
 interesses  mundos · histórias · personagens
@@ -110,9 +110,9 @@ FINAL FANTASY ·································
 KINGDOM HEARTS ································· 372 capturas de tela
 └─ Kingdom Hearts HD 1.5+2.5      372  ████████████  ● CONCLUÍDO
 OTHER WORLDS ···················································
-├─ Luigi's Mansion                08   █░░░░░░░░░░░  ● COMPLETED
-└─ Pokémon                        —                  ● CONCLUÍDO
-TOTAL ······················· 1.002 capturas de tela · 6/6 completos
+├─ Luigi's Mansion                008  █░░░░░░░░░░░  ● COMPLETED
+└─ Pokémon                        047  ██░░░░░░░░░░  ● CONCLUÍDO
+TOTAL ······················· 1.057 capturas de tela · 6/6 completos
 ```
 
 <sub>Navegue pelas pastas: [`final-fantasy`](final-fantasy/) · [`kingdom-hearts`](kingdom-hearts/) · [`luigi-mansion`](luigi-mansion/) · [`pokemon`](pokemon/)</sub>
