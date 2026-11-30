@@ -106,12 +106,13 @@ FINAL FANTASY ·································
 ├─ Final Fantasy IV (3D)          117  ████░░░░░░░░  ● COMPLETED
 ├─ Final Fantasy X / X-2 HD       139  ████░░░░░░░░  ● COMPLETED
 └─ Final Fantasy VII Ever Crisis  024  █░░░░░░░░░░░  ● COMPLETED
+└─ Crisis Core: Final Fantasy VII 281                ● COMPLETED
 KINGDOM HEARTS ································· 372 screenshots
 └─ Kingdom Hearts HD 1.5+2.5      372  ████████████  ● COMPLETED
 OTHER WORLDS ···················································
-├─ Luigi's Mansion                —
-└─ Pokémon                        —
-TOTAL ······················· 799 screenshots · 5/5 completed
+├─ Luigi's Mansion                —                  ● COMPLETED
+└─ Pokémon                        —                  
+TOTAL ······················· 1.002 screenshots · 5/5 completed
 ```
 
 <sub>Browse the folders: [`final-fantasy`](final-fantasy/) · [`kingdom-hearts`](kingdom-hearts/) · [`luigi-mansion`](luigi-mansion/) · [`pokemon`](pokemon/)</sub>
